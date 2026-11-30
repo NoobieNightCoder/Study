@@ -1,0 +1,12 @@
+C:\labs\LPP\lab5\LinearAlgebra\bin\Debug\net11.0\LinearAlgebra.deps.json
+C:\labs\LPP\lab5\LinearAlgebra\bin\Debug\net11.0\LinearAlgebra.dll
+C:\labs\LPP\lab5\LinearAlgebra\bin\Debug\net11.0\LinearAlgebra.pdb
+C:\labs\LPP\lab5\LinearAlgebra\obj\Debug\net11.0\LinearAlgebra.GeneratedMSBuildEditorConfig.editorconfig
+C:\labs\LPP\lab5\LinearAlgebra\obj\Debug\net11.0\LinearAlgebra.AssemblyInfoInputs.cache
+C:\labs\LPP\lab5\LinearAlgebra\obj\Debug\net11.0\LinearAlgebra.AssemblyInfo.cs
+C:\labs\LPP\lab5\LinearAlgebra\obj\Debug\net11.0\LinearAlgebra.csproj.CoreCompileInputs.cache
+C:\labs\LPP\lab5\LinearAlgebra\obj\Debug\net11.0\LinearAlgebra.dll
+C:\labs\LPP\lab5\LinearAlgebra\obj\Debug\net11.0\refint\LinearAlgebra.dll
+C:\labs\LPP\lab5\LinearAlgebra\obj\Debug\net11.0\LinearAlgebra.pdb
+C:\labs\LPP\lab5\LinearAlgebra\obj\Debug\net11.0\ref\LinearAlgebra.dll
+C:\labs\LPP\lab5\LinearAlgebra\obj\Debug\net11.0\LinearAl.97A4EC9D.Up2Date

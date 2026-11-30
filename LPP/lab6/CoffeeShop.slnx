@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CoffeeShop.App/CoffeeShop.App.csproj" />
+  <Project Path="CoffeeShop.Core/CoffeeShop.Core.csproj" />
+  <Project Path="CoffeeShop.IO/CoffeeShop.IO.csproj" />
+</Solution>

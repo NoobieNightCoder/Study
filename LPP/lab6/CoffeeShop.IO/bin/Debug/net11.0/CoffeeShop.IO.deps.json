@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "CoffeeShop.IO/1.0.0": {
+        "dependencies": {
+          "CoffeeShop.Core": "1.0.0"
+        },
+        "runtime": {
+          "CoffeeShop.IO.dll": {}
+        }
+      },
+      "CoffeeShop.Core/1.0.0": {
+        "runtime": {
+          "CoffeeShop.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CoffeeShop.IO/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CoffeeShop.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

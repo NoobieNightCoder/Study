@@ -1,0 +1,7 @@
+{
+  "OrderCount": 10,
+  "GenerationIntervalMs": 500,
+  "GenerationRandomMs": 300,
+  "ProcessingTimeMs": 1500,
+  "ProcessingRandomMs": 700
+}

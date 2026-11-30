@@ -1,0 +1,12 @@
+C:\labs\LPP\lab6\CoffeeShop.Core\bin\Debug\net8.0\CoffeeShop.Core.deps.json
+C:\labs\LPP\lab6\CoffeeShop.Core\bin\Debug\net8.0\CoffeeShop.Core.dll
+C:\labs\LPP\lab6\CoffeeShop.Core\bin\Debug\net8.0\CoffeeShop.Core.pdb
+C:\labs\LPP\lab6\CoffeeShop.Core\obj\Debug\net8.0\CoffeeShop.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\labs\LPP\lab6\CoffeeShop.Core\obj\Debug\net8.0\CoffeeShop.Core.AssemblyInfoInputs.cache
+C:\labs\LPP\lab6\CoffeeShop.Core\obj\Debug\net8.0\CoffeeShop.Core.AssemblyInfo.cs
+C:\labs\LPP\lab6\CoffeeShop.Core\obj\Debug\net8.0\CoffeeShop.Core.csproj.CoreCompileInputs.cache
+C:\labs\LPP\lab6\CoffeeShop.Core\obj\Debug\net8.0\CoffeeShop.Core.dll
+C:\labs\LPP\lab6\CoffeeShop.Core\obj\Debug\net8.0\refint\CoffeeShop.Core.dll
+C:\labs\LPP\lab6\CoffeeShop.Core\obj\Debug\net8.0\CoffeeShop.Core.pdb
+C:\labs\LPP\lab6\CoffeeShop.Core\obj\Debug\net8.0\ref\CoffeeShop.Core.dll
+C:\labs\LPP\lab6\CoffeeShop.Core\obj\Debug\net8.0\CoffeeSh.3EBECC52.Up2Date

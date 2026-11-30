@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\labs\\LPP\\lab5\\LinearAlgebra.Tests\\LinearAlgebra.Tests.csproj": {}
+    "C:\\labs\\Study\\LPP\\lab5\\LinearAlgebra.Tests\\LinearAlgebra.Tests.csproj": {}
   },
   "projects": {
-    "c:\\labs\\LPP\\lab5\\LinearAlgebra.Tests\\LinearAlgebra.Tests.csproj": {
+    "C:\\labs\\Study\\LPP\\lab5\\LinearAlgebra.Tests\\LinearAlgebra.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\labs\\LPP\\lab5\\LinearAlgebra.Tests\\LinearAlgebra.Tests.csproj",
+        "projectUniqueName": "C:\\labs\\Study\\LPP\\lab5\\LinearAlgebra.Tests\\LinearAlgebra.Tests.csproj",
         "projectName": "LinearAlgebra.Tests",
-        "projectPath": "c:\\labs\\LPP\\lab5\\LinearAlgebra.Tests\\LinearAlgebra.Tests.csproj",
+        "projectPath": "C:\\labs\\Study\\LPP\\lab5\\LinearAlgebra.Tests\\LinearAlgebra.Tests.csproj",
         "packagesPath": "C:\\Users\\Noobie\\.nuget\\packages\\",
-        "outputPath": "c:\\labs\\LPP\\lab5\\LinearAlgebra.Tests\\obj\\",
+        "outputPath": "C:\\labs\\Study\\LPP\\lab5\\LinearAlgebra.Tests\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -34,8 +34,8 @@
             "framework": "net11.0",
             "targetAlias": "net11.0",
             "projectReferences": {
-              "C:\\labs\\LPP\\lab5\\LinearAlgebra\\LinearAlgebra.csproj": {
-                "projectPath": "C:\\labs\\LPP\\lab5\\LinearAlgebra\\LinearAlgebra.csproj"
+              "C:\\labs\\Study\\LPP\\lab5\\LinearAlgebra\\LinearAlgebra.csproj": {
+                "projectPath": "C:\\labs\\Study\\LPP\\lab5\\LinearAlgebra\\LinearAlgebra.csproj"
               }
             }
           }
@@ -408,14 +408,14 @@
         }
       }
     },
-    "C:\\labs\\LPP\\lab5\\LinearAlgebra\\LinearAlgebra.csproj": {
+    "C:\\labs\\Study\\LPP\\lab5\\LinearAlgebra\\LinearAlgebra.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\labs\\LPP\\lab5\\LinearAlgebra\\LinearAlgebra.csproj",
+        "projectUniqueName": "C:\\labs\\Study\\LPP\\lab5\\LinearAlgebra\\LinearAlgebra.csproj",
         "projectName": "LinearAlgebra",
-        "projectPath": "C:\\labs\\LPP\\lab5\\LinearAlgebra\\LinearAlgebra.csproj",
+        "projectPath": "C:\\labs\\Study\\LPP\\lab5\\LinearAlgebra\\LinearAlgebra.csproj",
         "packagesPath": "C:\\Users\\Noobie\\.nuget\\packages\\",
-        "outputPath": "C:\\labs\\LPP\\lab5\\LinearAlgebra\\obj\\",
+        "outputPath": "C:\\labs\\Study\\LPP\\lab5\\LinearAlgebra\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

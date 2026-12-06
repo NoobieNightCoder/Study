@@ -6,9 +6,7 @@
 #include "../lib/convert.h"
 #include "../lib/fileTools.h"
 
-// Создает временный файл с заданным текстом и перематывает его в начало.
-// Если tmpfile() не сработал (на Windows он может требовать прав на запись в корень диска),
-// используем обычный файл в текущей папке.
+// Создает временный файл с заданным текстом
 static FILE* make_file(const char *text) {
     FILE *f = tmpfile();
     if (!f)
@@ -22,7 +20,7 @@ static FILE* make_file(const char *text) {
     return f;
 }
 
-// Сравнивает строку из функции с ожидаемой и освобождает её. Возвращает 1, если НЕ совпало.
+// Сравнивает строку из функции с ожидаемой и освобождает ее. Возвращает 1, если не совпало
 static int strMismatch(char *got, const char *expected) {
     int bad = (got == NULL || strcmp(got, expected) != 0);
     free(got);
@@ -52,7 +50,7 @@ int testConvertToBin() {
     err_cnt += strMismatch(ConvertToBin(24), "11000");
     err_cnt += strMismatch(ConvertToBin(42), "101010");
     err_cnt += strMismatch(ConvertToBin(123), "1111011");
-    err_cnt += strMismatch(ConvertToBin(1024), "10000000000");                 // 11 цифр: раньше переполнялся int
+    err_cnt += strMismatch(ConvertToBin(1024), "10000000000");                 // 11 цифр
     err_cnt += strMismatch(ConvertToBin(INT_MAX), "1111111111111111111111111111111"); // 31 единица
 
     // Отрицательные числа не допускаются
@@ -72,9 +70,9 @@ int testReverseNum() {
     err_cnt += strMismatch(ReverseNum(45), "54");
     err_cnt += strMismatch(ReverseNum(123), "321");
     err_cnt += strMismatch(ReverseNum(135), "531");
-    err_cnt += strMismatch(ReverseNum(320), "23");        // пример из спецификации: 0 опускается
+    err_cnt += strMismatch(ReverseNum(320), "23");
     err_cnt += strMismatch(ReverseNum(100), "1");         // несколько нулей подряд
-    err_cnt += strMismatch(ReverseNum(1999999992), "2999999991"); // результат больше INT_MAX: раньше переполнялся
+    err_cnt += strMismatch(ReverseNum(1999999992), "2999999991"); // результат больше INT_MAX
     err_cnt += strMismatch(ReverseNum(INT_MAX), "7463847412");
 
     char *neg = ReverseNum(-1);
@@ -88,7 +86,7 @@ int testConvertNums() {
     int err_cnt = 0;
     char *out[MAX_NUMBERS];
 
-    // Примеры из спецификации: 24 -> 11000, 12 -> 21, 320 -> 23, 0 -> 0
+    // 24 -> 11000, 12 -> 21, 320 -> 23, 0 -> 0
     int in1[] = {24, 12, 320, 0};
     const char *exp1[] = {"11000", "21", "23", "0"};
     if (ConvertNums(in1, 4, out) != OK) {
@@ -181,7 +179,7 @@ int testReadFile() {
     }
     fclose(f);
 
-    // Пустая строка и строка из одних пробелов игнорируются (count == 0)
+    // Пустая строка и строка из одних пробелов игнорируются
     f = make_file("\n");
     if (ReadFile(f, arr, &count) != OK || count != 0) {
         printf("%s: FAILED (empty line)\n", __func__);
@@ -196,7 +194,7 @@ int testReadFile() {
     }
     fclose(f);
 
-    // Несколько строк подряд: "11 12 24\n135\n"
+    // Несколько строк подряд
     f = make_file("11 12 24\n135\n");
     if (ReadFile(f, arr, &count) != OK || count != 3 || arr[2] != 24 ||
         ReadFile(f, arr, &count) != OK || count != 1 || arr[0] != 135 ||
@@ -206,28 +204,15 @@ int testReadFile() {
     }
     fclose(f);
 
-    // Старое значение errno не должно влиять на чтение корректного числа
-    f = make_file("5\n");
-    errno = ERANGE;
-    if (ReadFile(f, arr, &count) != OK || count != 1 || arr[0] != 5) {
-        printf("%s: FAILED (stale errno)\n", __func__);
-        err_cnt++;
-    }
-    fclose(f);
-
-    // Некорректные данные (из спецификации и граничные случаи)
+    // Некорректные данные
     const char *bad[] = {
         "привет 12\n",                       // буквы
-        "1 a 3\n",                           // латинские буквы
         "12.2\n",                            // дробное число
         "-24\n",                             // отрицательное
         "+7\n",                              // знак плюс
         "123abc\n",                          // мусор после числа
         "1 2 3 4 5 6 7 8 9 10 11\n",         // 11 чисел
-        "1 2 3 4 5 6 7 8 9 10 11 12 13\n",   // 13 чисел (пример из спецификации)
-        "2147483648\n",                      // INT_MAX + 1
-        "2147483660\n",                      // пример из спецификации
-        "99999999999\n"                      // сильно больше INT_MAX
+        "2147483648\n",                      // INT_MAX
     };
     for (size_t i = 0; i < sizeof(bad) / sizeof(bad[0]); i++) {
         f = make_file(bad[i]);

@@ -1,20 +1,24 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Noobie\\Documents\\Github\\Study\\LPP\\lab5\\LinearAlgebra\\LinearAlgebra.csproj": {}
+    "C:\\labs\\Study\\LPP\\lab5\\LinearAlgebra\\LinearAlgebra.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Noobie\\Documents\\Github\\Study\\LPP\\lab5\\LinearAlgebra\\LinearAlgebra.csproj": {
+    "C:\\labs\\Study\\LPP\\lab5\\LinearAlgebra\\LinearAlgebra.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Noobie\\Documents\\Github\\Study\\LPP\\lab5\\LinearAlgebra\\LinearAlgebra.csproj",
+        "projectUniqueName": "C:\\labs\\Study\\LPP\\lab5\\LinearAlgebra\\LinearAlgebra.csproj",
         "projectName": "LinearAlgebra",
-        "projectPath": "C:\\Users\\Noobie\\Documents\\Github\\Study\\LPP\\lab5\\LinearAlgebra\\LinearAlgebra.csproj",
+        "projectPath": "C:\\labs\\Study\\LPP\\lab5\\LinearAlgebra\\LinearAlgebra.csproj",
         "packagesPath": "C:\\Users\\Noobie\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Noobie\\Documents\\Github\\Study\\LPP\\lab5\\LinearAlgebra\\obj\\",
+        "outputPath": "C:\\labs\\Study\\LPP\\lab5\\LinearAlgebra\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
           "C:\\Users\\Noobie\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -22,6 +26,7 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {

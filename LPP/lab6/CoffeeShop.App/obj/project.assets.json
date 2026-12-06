@@ -46,19 +46,24 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Noobie\\.nuget\\packages\\": {}
+    "C:\\Users\\Noobie\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Noobie\\Documents\\Github\\Study\\LPP\\lab6\\CoffeeShop.App\\CoffeeShop.App.csproj",
+      "projectUniqueName": "C:\\labs\\Study\\LPP\\lab6\\CoffeeShop.App\\CoffeeShop.App.csproj",
       "projectName": "CoffeeShop.App",
-      "projectPath": "C:\\Users\\Noobie\\Documents\\Github\\Study\\LPP\\lab6\\CoffeeShop.App\\CoffeeShop.App.csproj",
+      "projectPath": "C:\\labs\\Study\\LPP\\lab6\\CoffeeShop.App\\CoffeeShop.App.csproj",
       "packagesPath": "C:\\Users\\Noobie\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Noobie\\Documents\\Github\\Study\\LPP\\lab6\\CoffeeShop.App\\obj\\",
+      "outputPath": "C:\\labs\\Study\\LPP\\lab6\\CoffeeShop.App\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
       "configFilePaths": [
         "C:\\Users\\Noobie\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -66,6 +71,7 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -73,11 +79,11 @@
           "framework": "net11.0",
           "targetAlias": "net11.0",
           "projectReferences": {
-            "C:\\Users\\Noobie\\Documents\\Github\\Study\\LPP\\lab6\\CoffeeShop.Core\\CoffeeShop.Core.csproj": {
-              "projectPath": "C:\\Users\\Noobie\\Documents\\Github\\Study\\LPP\\lab6\\CoffeeShop.Core\\CoffeeShop.Core.csproj"
+            "C:\\labs\\Study\\LPP\\lab6\\CoffeeShop.Core\\CoffeeShop.Core.csproj": {
+              "projectPath": "C:\\labs\\Study\\LPP\\lab6\\CoffeeShop.Core\\CoffeeShop.Core.csproj"
             },
-            "C:\\Users\\Noobie\\Documents\\Github\\Study\\LPP\\lab6\\CoffeeShop.IO\\CoffeeShop.IO.csproj": {
-              "projectPath": "C:\\Users\\Noobie\\Documents\\Github\\Study\\LPP\\lab6\\CoffeeShop.IO\\CoffeeShop.IO.csproj"
+            "C:\\labs\\Study\\LPP\\lab6\\CoffeeShop.IO\\CoffeeShop.IO.csproj": {
+              "projectPath": "C:\\labs\\Study\\LPP\\lab6\\CoffeeShop.IO\\CoffeeShop.IO.csproj"
             }
           }
         }

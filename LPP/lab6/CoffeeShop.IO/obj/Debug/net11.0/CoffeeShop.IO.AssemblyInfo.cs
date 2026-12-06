@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CoffeeShop.IO")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+23234b9cb1366d616787986c533a798dbbfb29ad")]
 [assembly: System.Reflection.AssemblyProductAttribute("CoffeeShop.IO")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CoffeeShop.IO")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

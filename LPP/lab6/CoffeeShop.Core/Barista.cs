@@ -23,7 +23,6 @@ public class Barista : IOrderHandler
         order.MarkInProgress(Id);
         OrderStarted?.Invoke(this, new OrderEventArgs(order));
 
-        // Имитация приготовления кофе
         await Task.Delay(RandomDelay.Next(_settings.ProcessingTimeMs, _settings.ProcessingRandomMs));
 
         order.MarkCompleted();

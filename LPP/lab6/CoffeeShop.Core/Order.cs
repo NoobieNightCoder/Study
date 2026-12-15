@@ -8,8 +8,7 @@ public class Order
     public DateTime? CompletedAt { get; private set; }
     public int? HandlerId { get; private set; }
 
-    public TimeSpan TotalTime =>
-        CompletedAt.HasValue ? CompletedAt.Value - CreatedAt : TimeSpan.Zero;
+    public TimeSpan TotalTime => CompletedAt.HasValue ? CompletedAt.Value - CreatedAt : TimeSpan.Zero;
 
     public Order(int id)
     {

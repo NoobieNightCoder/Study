@@ -4,17 +4,24 @@ using CoffeeShop.IO;
 
 namespace CoffeeShop.App;
 
+public enum ProgramCode
+{
+    Ok,
+    ConfigError,
+    FileError,
+    UnknownError
+}
+
 public static class Program
 {
     private const string LogFileName = "coffeeshop_log.txt";
+    private const string ConfigName = "config.json";
 
-    public static async Task<int> Main(string[] args)
+    public static async Task<int> Main()
     {
-        Console.OutputEncoding = Encoding.UTF8;
-
         try
         {
-            string configPath = args.Length > 0 ? args[0] : Path.Combine(AppContext.BaseDirectory, "config.json");
+            string configPath = Path.Combine(AppContext.BaseDirectory, ConfigName);
 
             var settings = new SettingsLoader().Load(configPath);
 
@@ -23,7 +30,7 @@ public static class Program
             {
                 Console.WriteLine("Ошибки в конфигурации:");
                 errors.ForEach(error => Console.WriteLine("  - " + error));
-                return 1;
+                return (int)ProgramCode.ConfigError;
             }
 
             int baristaCount = ConsoleInput.ReadBaristaCount(Cafe.MinBaristaCount, Cafe.MaxBaristaCount);
@@ -35,23 +42,23 @@ public static class Program
             var statistics = await shop.RunAsync();
 
             StatisticsPrinter.Print(statistics, logger);
-            Console.WriteLine($"Полный журнал сохранён в файл: {LogFileName}");
-            return 0;
+            Console.WriteLine($"Полный журнал сохранен в файл: {LogFileName}");
+            return (int)ProgramCode.Ok;
         }
         catch (SettingsLoadException ex)
         {
             Console.WriteLine("Ошибка конфигурации: " + ex.Message);
-            return 1;
+            return (int)ProgramCode.ConfigError;
         }
         catch (IOException ex)
         {
             Console.WriteLine("Ошибка работы с файлом: " + ex.Message);
-            return 2;
+            return (int)ProgramCode.FileError;
         }
         catch (Exception ex)
         {
             Console.WriteLine("Непредвиденная ошибка: " + ex.Message);
-            return 3;
+            return (int)ProgramCode.UnknownError;
         }
     }
 }

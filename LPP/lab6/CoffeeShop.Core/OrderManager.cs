@@ -7,8 +7,7 @@ public class OrderManager
     private readonly List<IOrderHandler> _handlers;
     private readonly List<Order> _allOrders = new();
     private readonly int _expectedCount;
-    private readonly TaskCompletionSource _allCompleted =
-        new(TaskCreationOptions.RunContinuationsAsynchronously);
+    private readonly TaskCompletionSource _allCompleted = new(TaskCreationOptions.RunContinuationsAsynchronously);
     private int _completedCount;
 
     public event EventHandler<QueueChangedEventArgs>? QueueChanged;

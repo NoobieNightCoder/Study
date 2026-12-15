@@ -25,7 +25,7 @@ public class EventReporter
     {
         manager.QueueChanged += (s, e) =>
         {
-            string action = e.IsAdded ? "ждёт в очереди" : "взят из очереди";
+            string action = e.IsAdded ? "ждет в очереди" : "взят из очереди";
             _logger.Log($"Заказ #{e.Order.Id} {action}. Длина очереди: {e.Length}");
         };
     }

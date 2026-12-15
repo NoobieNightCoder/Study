@@ -12,8 +12,7 @@ public class Cafe
     public Cafe(SimulationSettings settings, int baristaCount, IEventLogger logger)
     {
         if (baristaCount < MinBaristaCount || baristaCount > MaxBaristaCount)
-            throw new ArgumentOutOfRangeException(nameof(baristaCount),
-                $"Количество бариста должно быть от {MinBaristaCount} до {MaxBaristaCount}.");
+            throw new ArgumentOutOfRangeException(nameof(baristaCount), $"Количество бариста должно быть от {MinBaristaCount} до {MaxBaristaCount}.");
 
         _settings = settings;
         _baristaCount = baristaCount;
@@ -23,12 +22,8 @@ public class Cafe
     public async Task<Statistics> RunAsync()
     {
         var generator = new OrderGenerator(_settings);
-        var baristas = Enumerable.Range(1, _baristaCount)
-                                 .Select(id => new Barista(id, _settings))
-                                 .ToList();
+        var baristas = Enumerable.Range(1, _baristaCount).Select(id => new Barista(id, _settings)).ToList();
 
-        // Подписчик журнала создаётся раньше менеджера,
-        // чтобы сообщение о заказе появлялось раньше сообщений об очереди.
         var reporter = new EventReporter(_logger);
         reporter.Subscribe(generator);
         foreach (var barista in baristas)

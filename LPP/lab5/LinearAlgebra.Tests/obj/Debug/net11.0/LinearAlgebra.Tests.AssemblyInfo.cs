@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LinearAlgebra.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+708ca7f635b23901b39d70e5de8bea8b8c541e0e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e744b184200108585c9dc3297f85b401a232aa68")]
 [assembly: System.Reflection.AssemblyProductAttribute("LinearAlgebra.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LinearAlgebra.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
